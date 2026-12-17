@@ -1,0 +1,11 @@
+{
+  "title": "neon cars racers",
+  "description": "Compite en carreras arcade contra bots, salta obstáculos y desbloquea superautos mientras conduces un Tesla.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
