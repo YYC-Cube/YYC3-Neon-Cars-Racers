@@ -20,6 +20,7 @@
 [![Contributing](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
 [![Code of Conduct](https://img.shields.io/badge/code_of_conduct-required-red)](CODE_OF_CONDUCT.md)
 [![Security Policy](https://img.shields.io/badge/security-policy-blueviolet)](SECURITY.md)
+[![Coverage](https://img.shields.io/badge/coverage-65%25-green)](./vitest.config.ts) <!-- yyc3:coverage-badge -->
 
 Neon Cars Racers 是一款西班牙语界面的霓虹夜山道竞速浏览器游戏：SVG 伪 3D 视角下与三位 AI 车手（Ghost/Viper/Phantom）比拼 2400m 冲线，含加速/刹车/转向/跳跃/氮气五键操控、车道障碍躲避、车库选车（Tesla/Porsche/Lamborghini/Bugatti）与积分解锁经济。React 19 + Vite 8 + Tailwind CSS 4，无游戏引擎。Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
 
