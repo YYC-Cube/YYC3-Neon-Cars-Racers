@@ -1,0 +1,23 @@
+import { defineConfig, type ConfigEnv, type UserConfig } from "vitest/config";
+import baseConfig from "./vite.config.ts";
+
+export default defineConfig(async (env: ConfigEnv): Promise<UserConfig> => {
+  const base = (typeof baseConfig === "function"
+    ? await (baseConfig as unknown as (e: ConfigEnv) => UserConfig | Promise<UserConfig>)(env)
+    : await baseConfig) as UserConfig;
+  return {
+    ...base,
+    test: {
+      ...(base.test || {}),
+      environment: "node",
+      include: ["tests/**/*.test.{ts,tsx}", "src/**/*.test.{ts,tsx}"],
+      coverage: {
+        provider: "v8",
+        reporter: ["text"],
+        include: ["src/App.tsx"],
+        exclude: ["src/**/*.d.ts", "src/main.tsx", "**/*.test.*", "**/__tests__/**"],
+        thresholds: {"statements": 54, "branches": 46, "functions": 61, "lines": 65},
+      },
+    },
+  };
+});
