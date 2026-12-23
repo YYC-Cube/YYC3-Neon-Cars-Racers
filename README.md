@@ -24,6 +24,21 @@
 
 Neon Cars Racers 是一款西班牙语界面的霓虹夜山道竞速浏览器游戏：SVG 伪 3D 视角下与三位 AI 车手（Ghost/Viper/Phantom）比拼 2400m 冲线，含加速/刹车/转向/跳跃/氮气五键操控、车道障碍躲避、车库选车（Tesla/Porsche/Lamborghini/Bugatti）与积分解锁经济。React 19 + Vite 8 + Tailwind CSS 4，无游戏引擎。Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
 
+## 🌍 设计语言 · Design Language
+
+**双语全局全维度覆盖 / Bilingual global coverage in all dimensions**
+
+- 当前语种 / Current language：**中文 / Chinese**（默认显示 / default display）
+- 副语种 / Secondary language：English
+- 可安装 YYC³ 自研语言包 / Installable YYC³ self-developed i18n package：
+
+```bash
+npm i @yyc3/i18n-core
+```
+
+> `@yyc3/i18n-core` 是 YYC³（YanYuCloudCube）智能应用链中的国际化基础设施层，为整个生态提供多语言、AI 翻译、MCP 协议集成能力——YYC³ 生态「五高五标五化五维」核心理念在国际化领域的具体落地。
+> `@yyc3/i18n-core` is the i18n infrastructure layer of the YYC³ (YanYuCloudCube) intelligent application chain, providing multilingual support, AI translation and MCP protocol integration — a concrete implementation of the YYC³ "Five-High, Five-Standard, Five-Transformation, Five-Dimension" philosophy.
+
 ## 特性
 
 - **伪 3D SVG 赛道**（`src/App.tsx` Track）：透视缩放与动态条纹/护栏渲染，`RearCar` 组件按变体绘制车辆（含 `tesla-plaid.webp` 精灵图与矢量回退）。
