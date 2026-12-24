@@ -3,6 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
+  "keywords": ["yyc3-neon-cars-racers", "ai-family", "cars", "coverage-gated", "game", "neon", "racing", "typescript", "webgl", "yanyucloudcube", "yyc3"],
   "scripts": {
     "dev": "vite",
     "build": "vite build",
