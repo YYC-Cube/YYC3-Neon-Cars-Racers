@@ -1,11 +1,15 @@
 {
-  "title": "neon cars racers",
-  "description": "Compite en carreras arcade contra bots, salta obstáculos y desbloquea superautos mientras conduces un Tesla.",
+  "title": "YYC³ 霓虹赛车",
+  "description": "街机风格赛车游戏，与机器人竞速、跳跃障碍并解锁超级跑车。",
   "robots": {
     "index": false
   },
   "accessibility": {
     "addBypassLinks": false,
     "ignoreReducedMotion": false
+  },
+  "language": "zh-CN",
+  "icons": {
+    "icon": "/yyc3-icons/favicon/favicon.ico"
   }
 }
